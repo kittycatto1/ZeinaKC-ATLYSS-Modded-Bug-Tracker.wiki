@@ -60,10 +60,44 @@ Reported by Sonya
 ### [EasyVanity](https://thunderstore.io/c/atlyss/p/WatchingPotatoes/EasyVanity/)
 Reported by Xesy
 - V1.2.3: Completely bricks the use of the vanity system
-- V1.2.4: Patched but lacks EasySettings support
+- V1.2.4: Patched but lacks EasySettings support, manually configurable via `ez.vanity.cfg`
 
 ### [AutoMapRoom](https://thunderstore.io/c/atlyss/p/s0apy/AutoMapRoom/)
 - V1.3.1: Room chat removed
 - V1.3.2: Patched
 
 ## Confirmed Survivors
+Just a quick list of mods that didn't seem to encounter issues or got reports, rather hastily put together, missing some things, and sorted differently. If you want something added here just ask.
+- Homebrewery (mostly)
+- AtlyssGLTF
+- AtlyssCharacterFreedom
+- MapLoader (Sonya)
+- AtlyssCharacterMenuPlus
+- PartyUp
+- ButteredLillysBeyondLimits
+- AtlyssDiscordRichPresence
+- ControlTweaks
+- AutoSaver (mostly)
+- Clearwater_ToolbarTweaks
+- CodeYapper
+- ChatColors
+- CustomQuests
+- SQLite4BepInEx
+- AtlyssLua
+- ingame camera height
+- AtlyssJint
+- UIShortcuts
+- ATlyss_DPSUI (Soggy)
+- Yukieji UnityExplorer
+- Penggrin QoL
+- ServX
+- BetterSensitivitySlider
+- DiceAndColor
+- PerfectGuard
+- Spotilyss
+- RPNames
+- CRotater
+- Flees_AtlyssDedicatedServer
+- Prop Placer
+- Multitool
+- AutoModeration
