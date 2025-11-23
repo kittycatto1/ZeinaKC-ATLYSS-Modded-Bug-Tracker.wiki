@@ -38,3 +38,16 @@ The texture swapper wasn't designed for mod managers... The textures were forked
 - Overwrites ButteredLillysBeyondLimits due to sharing GUID
 
 ## Deprecated
+Deprecateds are a funny story. I'll add them as I see needed based on reports.
+### [AppearancePlus](https://thunderstore.io/c/atlyss/p/Nuilescent/AppearancePlus/)
+- Breaks your ability to send messages
+- Faulty file structure for automatic installs
+
+### [SpikeQuestItems](https://thunderstore.io/c/atlyss/p/ScottyFoxArt/SpikeQuestItems/)
+[Github page](https://github.com/ScottyFox/AtlyssModTesting/tree/main/MimicQuestItems) is available. Mod is broken for versions past July 2025
+- Bricks item quests from being completable
+- Crashes the game when sigil or kill quest progress is gained
+
+### [BepInEx Fixer](https://thunderstore.io/c/atlyss/p/StuntedRaccoon/BepInEx_Fixer/)
+[Github page](https://github.com/Skizerzz/BepInExFixer) is available. Mod is redundant for versions past July 2025
+- Throws out a giant error log and that's it, no harm
