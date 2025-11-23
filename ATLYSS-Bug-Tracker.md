@@ -1,7 +1,5 @@
 (WORK IN PROGRESS!)
 
-Aims to track bugs and known issues as they are relevant!
-
 ## SFW
 ### [No Safe Zone Cooldowns](https://thunderstore.io/c/atlyss/p/Vultumast/No_Safe_Zone_Cooldowns/)
 - Casting a skill twice in multiplayer causes infinite casting. TESTING CONDITIONS
