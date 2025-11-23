@@ -31,10 +31,6 @@ Reported by Xesy
 - V2.0.1: Doesn't work
 - Patched? WIP
 
-### [OrbColors](https://thunderstore.io/c/atlyss/p/Yavamar/OrbColors/)
-- V1.2.3: Doesn't work
-- Patched? Nope
-
 ### [ServerPrioritizer](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
 - V0.0.4: Doesn't work
 - Patched? Nope
@@ -82,6 +78,7 @@ Just a quick list of mods that didn't seem to encounter issues or got reports, r
 - CodeYapper
 - ChatColors
 - CustomQuests
+- OrbColors
 - SQLite4BepInEx
 - AtlyssLua
 - ingame camera height
