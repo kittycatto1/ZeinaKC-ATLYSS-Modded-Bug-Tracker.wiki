@@ -1,10 +1,6 @@
-(WORK IN PROGRESS!)
+Note: Most of the page is done, but I'm not fully satisfied yet.
 
 ## SFW
-### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
-[Github page](https://github.com/Marioalexsan/AtlyssMods/tree/main/AllowAnyNames) is available
-- Currently broken due to game updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#allowanynames)
-
 ### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
 [Github page](https://github.com/Snivyxxy/MoreBankTabsFixed) is available
 - Currently broken due to game updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#morebanktabsfixed)
