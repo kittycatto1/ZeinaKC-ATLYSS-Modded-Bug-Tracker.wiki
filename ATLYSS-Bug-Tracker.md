@@ -1,6 +1,48 @@
 (WORK IN PROGRESS!)
 
 ## SFW
+### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
+[Github page](https://github.com/Marioalexsan/AtlyssMods/tree/main/AllowAnyNames) is available
+- Currently broken due to game updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#allowanynames)
+
+### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
+[Github page](https://github.com/Snivyxxy/MoreBankTabsFixed) is available
+- Currently broken due to game updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#morebanktabsfixed)
+
+### [ValhATLYSS](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
+Very WIP mod so do expect bugs
+- Currently affected by game updates. [Issue](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
+
+### [Flees ServerPrioritizer](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
+[Github page](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/) is available
+- Currently broken due to game updates. [Issue](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
+
+### [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/)
+[Github page](https://github.com/sallys-workshop/Localyssation) is available
+- Throws out errors. Unproperly diagnosed currently
+
+### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
+[Discord thread](https://discord.com/channels/1395549829962137690/1429622216827338853) is available
+- Currently broken due to updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#chatx)
+
+### [UIShortcuts](https://thunderstore.io/c/atlyss/p/crpz1/UIShortcuts/)
+[Github page](https://github.com/crpz1/AtlyssUIShortcuts) is available
+- Pressing space bar on a world portal point that's greyed out lets you use it anyway (likely unintended but we take it as feature, just noted here)
+
+### [AtlyssPluginSettings](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/)
+[Github page](https://github.com/portalsam1/AtlyssPluginSettings) is available
+- Incompatible with EasySettings, appearing on top of it and not letting it be used
+- Currently broken due to updates. [Issue](https://github.com/portalsam1/AtlyssPluginSettings)
+
+### [Prop_Placer](https://thunderstore.io/c/atlyss/p/FireNoobsta/Prop_Placer/)
+Noted by the author
+- Joining a lobby with Prop Placer while not having the mod installed will throw out a bunch of errors upon loading (ignore it)
+
+### [Clearwater_ToolbarTweaks](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_ToolbarTweaks/)
+[Github page](https://github.com/ClearwaterUK/atlyss-uitweaks) is available
+- Throws out a error every time you load up a character (ignore it)
+- Auto-collector has the tendency to duplicate items, alongside allowing itself to pick up 25/24 items in your inventory
+
 ### [No Safe Zone Cooldowns](https://thunderstore.io/c/atlyss/p/Vultumast/No_Safe_Zone_Cooldowns/)
 - Casting a skill twice in multiplayer causes infinite casting. TESTING CONDITIONS
 
@@ -29,7 +71,9 @@
 
 ## NSFW
 ### [Scrumptious nudity pack](https://thunderstore.io/c/atlyss/p/noropic/Scrumptious_nudity_pack/)
-The texture swapper wasn't designed for mod managers... The textures were forked to Homebrewery, [Thunderstore page](https://thunderstore.io/c/atlyss/p/Noelle/MozesFeminity/). Texture replacer fork was made also using Homebrewery, [Discord thread](https://discord.com/channels/1395549829962137690/1411817828553720030)
+The texture swapper wasn't designed for mod managers... 
+- The character textures are MozesFeminity which have been ported to [Thunderstore](https://thunderstore.io/c/atlyss/p/Noelle/MozesFeminity/) as well
+- Texture replacer fork was made also using Homebrewery, [Discord thread](https://discord.com/channels/1395549829962137690/1411817828553720030)
 
 ### [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/)
 [Discord server](https://discord.gg/pa6tETMgw8) is available
