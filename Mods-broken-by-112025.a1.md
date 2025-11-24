@@ -1,4 +1,5 @@
-Quick list of mods broken by the November update (112025.a1 and higher), with a "patched?" check.
+Quick list of mods broken by the November update (112025.a1 and higher), with a "patched?" check.\
+Note: Oh hey, this list is basically done!
 
 ## Broken
 ### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
@@ -27,15 +28,15 @@ Reported by Xesy
 - V0.4.19: Doesn't seem to uncap levels for multiplayer clients
 - Patched? :PoonHausted:
 
-### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
-- V2.0.1: Doesn't work
-- Patched? WIP
-
 ### [ServerPrioritizer](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
 - V0.0.4: Doesn't work
 - Patched? Nope
 
 ## Patched
+### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
+- V2.0.1: Doesn't work
+- V2.0.2: Patched
+
 ### [HostModeration](https://thunderstore.io/c/atlyss/p/Marioalexsan/HostModeration/)
 Reported by Sonya
 - V1.0.0: Didn't work and broke chat
