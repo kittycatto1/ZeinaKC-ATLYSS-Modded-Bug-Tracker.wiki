@@ -16,6 +16,18 @@ Contacts
 Tracker (WIP)
 
 ## Homebrewery packs
+### [OrcaFinCape](https://thunderstore.io/c/atlyss/p/themossgarden/OrcaFinCape/)
+- Issue: Won't load via automatic installs
+- Solution: Plugins folder
+
+### [Funtime Foxy Skin for Poons](https://thunderstore.io/c/atlyss/p/Dr_Mango/Funtime_Foxy_Skin_for_Poons/)
+- Issue: Won't load via automatic installs
+- Solution: Plugins folder
+
+### [ShadowImp Siloh1 Edit NSFW](https://thunderstore.io/c/atlyss/p/Siloh1/ShadowImp_Siloh1_Edit_NSFW/)
+- Issue: Won't load via automatic installs
+- Solution: Plugins folder
+
 ### [Overalls](https://thunderstore.io/c/atlyss/p/Cozzy/Overalls/)
 - Issue: Won't load via automatic installs
 - Solution: Plugins folder
