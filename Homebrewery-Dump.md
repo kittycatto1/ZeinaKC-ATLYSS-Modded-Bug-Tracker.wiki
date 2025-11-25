@@ -1,5 +1,3 @@
-(WORK IN PROGRESS)
-
 "Because it's faster to put everything 1 place" -Me in my head\
 Simple Homebrewery tracker for keeping track of bugs & issues alongside quirks. Some of these will be eventually moved to the user manual instead or get patched.\
 Also acts as a diagnosis for Homebrewery packs, keeping track of what mods have issues and listing the solution, before being forwarded to the authors.\
@@ -43,25 +41,6 @@ Tracker (WIP)
 [Warning:Homebrewery] Novice Rifle-BlossomLizard-Scugs_and_Lizors-Weapon-RW-Rifle_Novice _hitSound name invalid: BlossomLizard-Scugs_and_Lizors-SFX-RW-Rifle_Base-HitSound
 ```
 - The HitSound SFX is a text file
-
-### [Shy Armory](https://thunderstore.io/c/atlyss/p/Shy_RP/Shy_Armory/)
-```
-- Shyarmory_Blackblade => JSON parse error: Missing a name for object member.
-- ShyArmory_GabeStaff => JSON parse error: Missing a name for object member.
-- ShyArmory_GunBlade1 => JSON parse error: Missing a name for object member.
-- ShyArmory_GunBlade2 => JSON parse error: Missing a name for object member.
-- ShyArmory_MochaMace => JSON parse error: Missing a name for object member.
-- ShyArmory_SkreetchSword => JSON parse error: Missing a name for object member.
-```
-- Solution: The last stat in `"_statStruct"` shouldn't end with a comma, because `},` will cover it
-```
-- Lovemaker-Shy_RP-Shy_Armory-Weapon-ShyArmory_BreakfastHammer _enchantCostItem didn't find a match: Focus Crystal
-- Brook's Spellblade-Shy_RP-Shy_Armory-Weapon-ShyArmory_BrookKnife _enchantCostItem didn't find a match: Focus Crystal
-- Sword of Elius-Shy_RP-Shy_Armory-Weapon-ShyArmory_EliusSword _enchantCostItem didn't find a match: Focus Crystal
-- Wild Havoc-Shy_RP-Shy_Armory-Weapon-ShyArmory_WildHavoc _enchantCostItem didn't find a match: Focus Crystal
-```
-- Solution: Idk what a Focus Crystal is or which pack has it, the JSON is fine
-- Note: Contacted author and will be patched eventually
 
 ### [WolfKann Skins](https://thunderstore.io/c/atlyss/p/WolfKann/WolfKann_Skins/)
 - Issue: `NOT HERE-WolfKann-WolfKann_Skins-Helm-WKFA_OOC_Hat _helmRender name invalid: WolfKann-WolfKann_Skins-ArmorRender-OOChat`
