@@ -1,10 +1,6 @@
 Note: Most of the page is done, but I'm not fully satisfied yet.
 
 ## SFW
-### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
-[Github page](https://github.com/Snivyxxy/MoreBankTabsFixed) is available
-- Currently broken due to game updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#morebanktabsfixed)
-
 ### [ValhATLYSS](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
 Very WIP mod so do expect bugs
 - Currently affected by game updates. [Issue](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
@@ -47,11 +43,12 @@ Noted by the author
 - Causes issues with XP and leveling up in multiplayer. Refer to [Issue #4](https://github.com/Yavamar/CustomQuests/issues/4)
 
 ### [ButteredLillysBeyondLimits](https://thunderstore.io/c/atlyss/p/ButteredLilly/ButteredLillysBeyondLimits/)
-[Github page](https://github.com/Buttered-Lilly/Lilly-s-Beyond-Limits) and [patcher](https://thunderstore.io/c/atlyss/p/Marioalexsan/BeyondLimitsPatcher/) are available
-- Throws out a warning log about MelonLoader (Only time I'll mention it, if you see this in other mods from the author, they can be ignored)
-- Applies a green color tag for *other* users with the mod. The host having the mod can lead to people's names being reset to fallback names (patcher solves this)
-- "Removes" the fog with no way to turn it off
-- Enabling the camera settings while Homebrewery's Camera Deluxe is enabled will brick your ability to zoom. Just /camera (BL) or /hb camera to fix it
+[Github page](https://github.com/Buttered-Lilly/Lilly-s-Beyond-Limits) and a [Patcher](https://thunderstore.io/c/atlyss/p/Marioalexsan/BeyondLimitsPatcher/) are available, `(Patcher)` is for issues patched by the Patcher.
+- Throws out a warning log about MelonLoader (Only time I'll mention it, if you see this in other mods from Lilly, ignore them)
+- Applies a green color tag for *other* users with the mod. The host having the mod can lead to people's names being reset to fallback names (Patcher)
+- "Removes" the fog with no way to turn it off (Patcher)
+- Enabling the camera settings while Homebrewery's Camera Deluxe is enabled will brick your ability to zoom. Just `/camera` (BL) or `/hb camera` to fix it
+- Includes "One size fits all" slider configurations which can't be turned off, indirectly messing with local sliders but nothing major
 - Overwrites [ButteredLillysAsciicharprotector](https://thunderstore.io/c/atlyss/p/ButteredLilly/ButteredLillysAsciicharprotector/) due to sharing GUID
 
 ### [Penggrirn QOL](https://thunderstore.io/c/atlyss/p/penggrin12/Penggrin_QOL/)
