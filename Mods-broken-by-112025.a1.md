@@ -2,19 +2,6 @@ Quick list of mods broken by the November update (112025.a1 and higher), with a 
 Note: Oh hey, this list is basically done!
 
 ## Broken
-### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
-- V1.3.10: Soft-locks the player upon loading a character
-- Patched? Nope
-<img width="1365" height="705" alt="Emote_Wheel" src="https://github.com/user-attachments/assets/1e05afb0-b3ed-48bf-8e2f-8a7181eebf98" />
-
-### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
-Reported by Sonya
-- V1.0.1: Visual bugs, clicking on either vanilla or modded #4-8 tabs just highlights both, with 9th tab being safe
-- V2.0.1: FPS drops with an empty half-opened storage
-- Patched? Nope
-<img width="632" height="376" alt="V1 0 1" src="https://github.com/user-attachments/assets/004d7c81-136e-4ab2-a47b-59fb4557e6fd" />
-<img width="295" height="375" alt="V2 0 1" src="https://github.com/user-attachments/assets/33b24c2c-feb7-4004-b768-96cea4bc2fa6" />
-
 ### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
 Reported by Xesy
 - V1.9.2: Bricks your ability to open the chat and crashes the game if you do send a message. Its features technically work
@@ -33,6 +20,19 @@ Reported by Xesy
 - Patched? Nope
 
 ## Patched
+### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
+- V1.3.10: Soft-locks the player upon loading a character
+- V1.3.11: Patched
+<img width="1365" height="705" alt="Emote_Wheel" src="https://github.com/user-attachments/assets/1e05afb0-b3ed-48bf-8e2f-8a7181eebf98" />
+
+### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
+Reported by Sonya
+- V1.0.1: Visual bugs, clicking on either vanilla or modded #4-8 tabs just highlights both, with 9th tab being safe
+- V2.0.1: FPS drops with an empty half-opened storage
+- V2.1.0: Patched
+<img width="632" height="376" alt="V1 0 1" src="https://github.com/user-attachments/assets/004d7c81-136e-4ab2-a47b-59fb4557e6fd" />
+<img width="295" height="375" alt="V2 0 1" src="https://github.com/user-attachments/assets/33b24c2c-feb7-4004-b768-96cea4bc2fa6" />
+
 ### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
 - V2.0.1: Doesn't work
 - V2.0.2: Patched
