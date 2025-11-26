@@ -1,6 +1,12 @@
 Note: Most of the page is done, but I'm not fully satisfied yet.
 
 ## SFW
+### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
+- 112025.a2 broke it again. [Issue]()
+
+### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
+- Still stinky. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#morebanktabsfixed)
+
 ### [ValhATLYSS](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
 Very WIP mod so do expect bugs
 - Currently affected by game updates. [Issue](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
