@@ -5,10 +5,6 @@ Note: Most of the page is done, but I'm not fully satisfied yet.
 Very WIP mod so do expect bugs
 - Currently affected by game updates. [Issue](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
 
-### [Flees ServerPrioritizer](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
-[Github page](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/) is available
-- Currently broken due to game updates. [Issue](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
-
 ### [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/)
 [Github page](https://github.com/sallys-workshop/Localyssation) is available
 - Throws out errors. Unproperly diagnosed currently
