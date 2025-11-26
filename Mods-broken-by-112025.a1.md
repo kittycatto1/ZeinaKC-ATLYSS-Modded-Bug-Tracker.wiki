@@ -15,10 +15,6 @@ Reported by Xesy
 - V0.4.19: Doesn't seem to uncap levels for multiplayer clients
 - Patched? :PoonHausted:
 
-### [ServerPrioritizer](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
-- V0.0.4: Doesn't work
-- Patched? Nope
-
 ## Patched
 ### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
 - V1.3.10: Soft-locks the player upon loading a character
@@ -32,6 +28,10 @@ Reported by Sonya
 - V2.1.0: Patched
 <img width="632" height="376" alt="V1 0 1" src="https://github.com/user-attachments/assets/004d7c81-136e-4ab2-a47b-59fb4557e6fd" />
 <img width="295" height="375" alt="V2 0 1" src="https://github.com/user-attachments/assets/33b24c2c-feb7-4004-b768-96cea4bc2fa6" />
+
+### [ServerPrioritizer](https://thunderstore.io/c/atlyss/p/FleeTime/Flees_ServerPrioritizer/)
+- V0.0.4: Doesn't work
+- V0.0.5: Switched to another [upload](https://thunderstore.io/c/atlyss/p/AtlyssModding/ServerPrioritizer/). We appreciate your efforts, Flee.
 
 ### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
 - V2.0.1: Doesn't work
