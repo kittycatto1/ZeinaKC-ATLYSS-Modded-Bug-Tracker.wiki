@@ -1,5 +1,7 @@
-Quick list of mods broken by the November update (112025.a1 and higher), with a "patched?" check.\
-Note: Oh hey, this list is basically done!
+Quick list of mods broken by the November update (112025.a1 and higher), with a "patched?" check.
+- 112025.a1: Most of this list
+- 112025.a2: Only broke Emote Wheel (again)
+- 112025.a3: Kiseff didn't forget, Homebrewery is bugged. Tracking at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery)
 
 ## Broken
 ### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
@@ -66,7 +68,7 @@ Reported by Xesy
 
 ## Confirmed Survivors
 Just a quick list of mods that didn't seem to encounter issues or got reports, rather hastily put together, missing some things, and sorted differently. If you want something added here just ask.
-- Homebrewery (mostly)
+- ~~Homebrewery (mostly)~~ 102025.a3
 - AtlyssGLTF
 - AtlyssCharacterFreedom
 - MapLoader (Sonya)
