@@ -11,13 +11,11 @@ Contacts
 - [Github Issues page](https://github.com/Catman-232/Homebrewery/issues)
 - [Trello page](https://trello.com/b/ScxR7Blt/homebrewery)
 
-Tracker (WIP)
+Tracker (tracking from V4.6.33)
+- Major: Homebrewery is able to load but custom items, Skrit's shop, and the phone are broken currently due to changes to the vanilla weapons code (102025.a3)
+- Minor: HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was (102025.a1)
 
 ## Homebrewery packs
-### [OrcaFinCape](https://thunderstore.io/c/atlyss/p/themossgarden/OrcaFinCape/)
-- Issue: Won't load via automatic installs
-- Solution: Plugins folder
-
 ### [Funtime Foxy Skin for Poons](https://thunderstore.io/c/atlyss/p/Dr_Mango/Funtime_Foxy_Skin_for_Poons/)
 - Issue: Won't load via automatic installs
 - Solution: Plugins folder
