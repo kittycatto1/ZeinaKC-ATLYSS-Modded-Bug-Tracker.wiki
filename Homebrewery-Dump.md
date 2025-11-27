@@ -16,6 +16,10 @@ Tracker (tracking from V4.6.33)
 - Minor: HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was (102025.a1)
 
 ## Homebrewery packs
+### [OrcaFinCape](https://thunderstore.io/c/atlyss/p/themossgarden/OrcaFinCape/)
+- Issue: Won't load via automatic installs
+- Solution: Plugins folder
+
 ### [Funtime Foxy Skin for Poons](https://thunderstore.io/c/atlyss/p/Dr_Mango/Funtime_Foxy_Skin_for_Poons/)
 - Issue: Won't load via automatic installs
 - Solution: Plugins folder
