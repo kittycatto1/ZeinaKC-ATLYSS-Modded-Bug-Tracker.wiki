@@ -1,12 +1,6 @@
 Note: Most of the page is done, but I'm not fully satisfied yet.
 
 ## SFW
-### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
-- 112025.a2 broke it again. [Issue]()
-
-### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
-- Still stinky. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#morebanktabsfixed)
-
 ### [ValhATLYSS](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
 Very WIP mod so do expect bugs
 - Currently affected by game updates. [Issue](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
@@ -77,14 +71,48 @@ The texture swapper wasn't designed for mod managers...
 ## Deprecated
 Deprecateds are a funny story. I'll add them as I see needed based on reports.
 ### [AppearancePlus](https://thunderstore.io/c/atlyss/p/Nuilescent/AppearancePlus/)
+Mod is broken for versions past July 2025
 - Breaks your ability to send messages
 - Faulty file structure for automatic installs
 
-### [SpikeQuestItems](https://thunderstore.io/c/atlyss/p/ScottyFoxArt/SpikeQuestItems/)
-[Github page](https://github.com/ScottyFox/AtlyssModTesting/tree/main/MimicQuestItems) is available. Mod is broken for versions past July 2025
-- Bricks item quests from being completable
-- Crashes the game when sigil or kill quest progress is gained
+### [Clearwater AdditionalFastTravel](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_AdditionalFastTravel/)
+[Github page](https://github.com/ClearwaterUK/atlyss-additionalfasttravel) is available. Mod is broken for versions past October 2025
+- /Warp soft-locks the player into infinite loading
+- /Goto simply doesn't work anymore
 
 ### [BepInEx Fixer](https://thunderstore.io/c/atlyss/p/StuntedRaccoon/BepInEx_Fixer/)
 [Github page](https://github.com/Skizerzz/BepInExFixer) is available. Mod is redundant for versions past July 2025
 - Throws out a giant error log and that's it, no harm
+
+### [ClassCombos](https://thunderstore.io/c/atlyss/p/Yavamar/ClassCombos/)
+Mod is broken for versions past July 2025
+- Soft-locks and crashes the game when loading a character
+
+### [ExtraSaveSlots](https://thunderstore.io/c/atlyss/p/Marioalexsan/ExtraSaveSlots/)
+Mod is redundant for versions past July 2025
+- Just throws out a harmless warning log once whenever the character selector is available
+
+### [SpikeQuestItems](https://thunderstore.io/c/atlyss/p/ScottyFoxArt/SpikeQuestItems/)
+[Github page](https://github.com/ScottyFox/AtlyssModTesting/tree/main/MimicQuestItems) is available. Mod is broken for versions past July 2025
+- Throws out giant errors when anything Quest related happens
+- Soft-locks item quests from being completable
+- Crashes the game when sigil or kill quest progress is gained
+
+### [MoreBankTabs](https://thunderstore.io/c/atlyss/p/16MB/MoreBankTabs/)
+[Github page](https://github.com/Jowdan3006/AtlyssMods) is available. Broken for versions past July 2025
+- Breaks Spike's storage, not allowing any parts of it to load or be interactable
+<img width="295" height="375" alt="MBT" src="https://github.com/user-attachments/assets/33b24c2c-feb7-4004-b768-96cea4bc2fa6" />
+
+### [quiet conditions](https://thunderstore.io/c/atlyss/p/reshiramu/quiet_conditions/)
+[Github page](https://github.com/reshiramuu/quiet-conditions) is available
+- Least breaking: Throws out giant errors when casting a skill it affected
+- Breaking: Drains you of your resources and fails to actually cast the skill
+- Soft-lock: Freezes you in a constant state of casting
+
+### [DyeCommands](https://thunderstore.io/c/atlyss/p/16MB/DyeCommands/)
+[Github page](https://github.com/Jowdan3006/AtlyssMods) is available. Broken for versions past July 2025
+- Breaks your ability to send messages
+
+### [GeistTool Tweaks](https://thunderstore.io/c/atlyss/p/Alyren/GeistTools_Tweaks/)
+- Messes up UI scaling
+<img width="1365" height="704" alt="GeistTool" src="https://github.com/user-attachments/assets/ddd07bc6-2040-49c4-ba2a-5adc7bad9c02" />
