@@ -26,6 +26,7 @@ Reported by Sonya (V2.0.1) and Emarcee (V2.1.0)
 - V1.0.1: Visual bugs, clicking on either vanilla or modded #4-8 tabs just highlights both, with 9th tab being safe
 - V2.0.1: FPS drops with an empty half-opened storage
 - V2.1.0: Patched. Seems to be creating a `atl_itemBank_00` file that is messing up tab 1
+- V2.1.1: Patched. (Hopefully)
 <img width="632" height="376" alt="V1 0 1" src="https://github.com/user-attachments/assets/004d7c81-136e-4ab2-a47b-59fb4557e6fd" />
 <img width="295" height="375" alt="V2 0 1" src="https://github.com/user-attachments/assets/33b24c2c-feb7-4004-b768-96cea4bc2fa6" />
 
