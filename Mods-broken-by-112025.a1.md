@@ -1,9 +1,12 @@
 Quick list of mods broken by the November update (112025.a1 and higher), with a "patched?" check.
 - 112025.a1: Most of this list
 - 112025.a2: Only broke Emote Wheel (again)
-- 112025.a3: Kiseff didn't forget, Homebrewery is bugged. Tracking at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery)
+- 112025.a3: Kiseff didn't forget, Homebrewery is bugged, tracking at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery). OrbColors is also bugged
 
 ## Broken
+### [OrbColors](https://thunderstore.io/c/atlyss/p/Yavamar/OrbColors/)
+- V1.2.3: Broken for the same reasons as Homebrewery. Soft-locking a bunch of stuff relating to shielding and weapons like shielding until interrupted, or being unable to shield at all, doing the same to weapons
+
 ### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
 - V1.3.10: Soft-locks the player upon loading a character
 - V1.3.11: Patched. Shit your pants 112025.a2 broke it, back to unpatched
@@ -68,7 +71,7 @@ Reported by Xesy
 
 ## Confirmed Survivors
 Just a quick list of mods that didn't seem to encounter issues or got reports, rather hastily put together, missing some things, and sorted differently. If you want something added here just ask.
-- ~~Homebrewery (mostly)~~ 102025.a3
+- ~~Homebrewery (mostly)~~ 112025.a3
 - AtlyssGLTF
 - AtlyssCharacterFreedom
 - MapLoader (Sonya)
@@ -82,7 +85,7 @@ Just a quick list of mods that didn't seem to encounter issues or got reports, r
 - CodeYapper
 - ChatColors
 - CustomQuests
-- OrbColors
+- ~~OrbColors~~ 102025.a3
 - SQLite4BepInEx
 - AtlyssLua
 - ingame camera height
