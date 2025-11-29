@@ -1,11 +1,12 @@
 Quick list of mods broken by the November update (112025.a1 and higher), with a "patched?" check.
 - 112025.a1: Most of this list
 - 112025.a2: Only broke Emote Wheel (again)
-- 112025.a3: Kiseff didn't forget, Homebrewery is bugged, tracking at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery). OrbColors is also bugged
+- 112025.a3: Kiseff didn't forget, Homebrewery was* bugged, tracking at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery). OrbColors is also bugged
 
 ## Broken
 ### [OrbColors](https://thunderstore.io/c/atlyss/p/Yavamar/OrbColors/)
 - V1.2.3: Broken for the same reasons as Homebrewery. Soft-locking a bunch of stuff relating to shielding and weapons like shielding until interrupted, or being unable to shield at all, doing the same to weapons
+- Patched? Nope
 
 ### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
 - V1.3.10: Soft-locks the player upon loading a character
