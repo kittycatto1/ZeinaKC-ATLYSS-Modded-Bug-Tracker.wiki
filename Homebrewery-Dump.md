@@ -11,9 +11,9 @@ Contacts
 - [Github Issues page](https://github.com/Catman-232/Homebrewery/issues)
 - [Trello page](https://trello.com/b/ScxR7Blt/homebrewery)
 
-Tracker (tracking from V4.6.34 now)
+Tracker (tracking from V4.6.35 now)
 - ~~Major (V4.6.33): Homebrewery is able to load but custom items, Skrit's shop, and the phone are broken currently due to changes to the vanilla weapons code (112025.a3)~~
-  - 4.6.34 Has patched this, update your Homebrewery and this note will be removed after sufficient time has passed
+  - 4.6.35 Has patched this, update your Homebrewery and this note will be removed after sufficient time has passed
 - Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was (112025.a1)
 
 ## Homebrewery packs
