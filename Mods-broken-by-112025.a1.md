@@ -16,7 +16,7 @@ Quick list of mods broken by the November update (112025.a1 and higher), with a 
 ### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
 Reported by Xesy
 - V1.9.2: Bricks your ability to open the chat and crashes the game if you do send a message. Its features technically work
-- Semi-Patched: Settings -> Game -> "(Hosting Allow Unicode)" patches ChatX to begin functioning again, the setting is server-sided for note
+- Semi-Patched: Seems to be fine after 112025.a3 (post-hotfix not the original)? Missing EasySettings section
 
 ### [AtlyssPluginSettings](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/)
 - V1.0.1: Semi-repeat of EasySettings, resets Settings.json before going dormant
