@@ -1,22 +1,18 @@
 Quick list of mods broken by the November update (112025.a1 and higher), with a "patched?" check.
 - 112025.a1: Most of this list
 - 112025.a2: Only broke Emote Wheel (again)
-- 112025.a3: Kiseff didn't forget, Homebrewery was* bugged, tracking at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery). OrbColors is also bugged
+- 112025.a3: Homebrewery and OrbColors got bugged, HB is patched but will track at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery)
+- 112025.a4: Nothing
 
 ## Broken
 ### [OrbColors](https://thunderstore.io/c/atlyss/p/Yavamar/OrbColors/)
 - V1.2.3: Broken for the same reasons as Homebrewery. Soft-locking a bunch of stuff relating to shielding and weapons like shielding until interrupted, or being unable to shield at all, doing the same to weapons
 - Patched? Nope
 
-### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
-- V1.3.10: Soft-locks the player upon loading a character
-- V1.3.11: Patched. Shit your pants 112025.a2 broke it, back to unpatched
-<img width="1365" height="705" alt="Emote_Wheel" src="https://github.com/user-attachments/assets/1e05afb0-b3ed-48bf-8e2f-8a7181eebf98" />
-
 ### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
 Reported by Xesy
 - V1.9.2: Bricks your ability to open the chat and crashes the game if you do send a message. Its features technically work
-- Semi-Patched: Seems to be fine after 112025.a3 (post-hotfix not the original)? Missing EasySettings section
+- Semi-Patched: Most features generally work after 112025.a3 except for EasySettings section, 500 Character Messages, Tall Chat Window, Hotkeys, etc
 
 ### [AtlyssPluginSettings](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/)
 - V1.0.1: Semi-repeat of EasySettings, resets Settings.json before going dormant
@@ -27,6 +23,12 @@ Reported by Xesy
 - Patched? :PoonHausted:
 
 ## Patched
+### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
+- V1.3.10: Soft-locks the player upon loading a character
+- V1.3.11: Patched. Shit your pants 112025.a2 broke it, back to unpatched
+- V1.3.12: Patched. Missing plugins folder so Dance emotes aren't appearing properly on mod managers unless manually tampered with
+<img width="1365" height="705" alt="Emote_Wheel" src="https://github.com/user-attachments/assets/1e05afb0-b3ed-48bf-8e2f-8a7181eebf98" />
+
 ### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
 Reported by Sonya (V2.0.1) and Emarcee (V2.1.0)
 - V1.0.1: Visual bugs, clicking on either vanilla or modded #4-8 tabs just highlights both, with 9th tab being safe
@@ -69,40 +71,3 @@ Reported by Xesy
 ### [AutoMapRoom](https://thunderstore.io/c/atlyss/p/s0apy/AutoMapRoom/)
 - V1.3.1: Room chat removed
 - V1.3.2: Patched
-
-## Confirmed Survivors
-Just a quick list of mods that didn't seem to encounter issues or got reports, rather hastily put together, missing some things, and sorted differently. If you want something added here just ask.
-- ~~Homebrewery (mostly)~~ 112025.a3
-- AtlyssGLTF
-- AtlyssCharacterFreedom
-- MapLoader (Sonya)
-- AtlyssCharacterMenuPlus
-- PartyUp
-- ButteredLillysBeyondLimits
-- AtlyssDiscordRichPresence
-- ControlTweaks
-- AutoSaver (mostly)
-- Clearwater_ToolbarTweaks
-- CodeYapper
-- ChatColors
-- CustomQuests
-- ~~OrbColors~~ 102025.a3
-- SQLite4BepInEx
-- AtlyssLua
-- ingame camera height
-- AtlyssJint
-- UIShortcuts
-- ATlyss_DPSUI (Soggy)
-- Yukieji UnityExplorer
-- Penggrin QoL
-- ServX
-- BetterSensitivitySlider
-- DiceAndColor
-- PerfectGuard
-- Spotilyss
-- RPNames
-- CRotater
-- Flees_AtlyssDedicatedServer
-- Prop Placer
-- Multitool
-- AutoModeration
