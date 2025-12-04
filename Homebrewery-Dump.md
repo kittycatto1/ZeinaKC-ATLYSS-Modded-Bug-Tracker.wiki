@@ -11,9 +11,9 @@ Contacts
 - [Github Issues page](https://github.com/Catman-232/Homebrewery/issues)
 - [Trello page](https://trello.com/b/ScxR7Blt/homebrewery)
 
-Tracker (tracking from V4.6.35 now)
-- ~~Major (V4.6.33): Homebrewery is able to load but custom items, Skrit's shop, and the phone are broken currently due to changes to the vanilla weapons code (112025.a3)~~
-  - 4.6.35 Has patched this, update your Homebrewery and this note will be removed after sufficient time has passed
+Tracker (tracking from V4.6.35)
+- Minor (V4.6.35): Calling more than 1 NPC at once using [ChatMacros](https://thunderstore.io/c/atlyss/p/Marioalexsan/ChatMacros/) will cause calling the HB Phone to jump to the first NPC called's position, alongside locking the player's camera to the position of that NPC
+- Minor (V4.6.35): Calling the Homebrewery Phone by command (`/hb call` or `/hb call hb`) will cause the player to rotate to the 0 0 0 XYZ, but using the Ctrl + P hotkey to call the phone instead (which doesn't do this), creates a new checkpoint for the command
 - Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was (112025.a1)
 
 ## Homebrewery packs
