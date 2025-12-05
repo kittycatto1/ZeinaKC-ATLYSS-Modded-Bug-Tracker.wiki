@@ -9,11 +9,6 @@ Quick list of mods broken by the November update (112025.a1 and higher), with a 
 - V1.2.3: Broken for the same reasons as Homebrewery. Soft-locking a bunch of stuff relating to shielding and weapons like shielding until interrupted, or being unable to shield at all, doing the same to weapons
 - Patched? Nope
 
-### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
-Reported by Xesy
-- V1.9.2: Bricks your ability to open the chat and crashes the game if you do send a message. Its features technically work
-- Semi-Patched: Most features generally work after 112025.a3 except for EasySettings section, 500 Character Messages, Tall Chat Window, Hotkeys, etc
-
 ### [AtlyssPluginSettings](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/)
 - V1.0.1: Semi-repeat of EasySettings, resets Settings.json before going dormant
 - Patched? Nope
@@ -23,10 +18,17 @@ Reported by Xesy
 - Patched? :PoonHausted:
 
 ## Patched
+### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
+Reported by Xesy
+- V1.9.2: Bricks your ability to open the chat and crashes the game if you do send a message. Its features technically work
+- Semi-Patched: Most features generally work after 112025.a3 except for EasySettings section, 500 Character Messages, Tall Chat Window, Hotkeys, etc
+- V2.0.0: Patched
+
 ### [Atlyss Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/)
 - V1.3.10: Soft-locks the player upon loading a character
 - V1.3.11: Patched. Shit your pants 112025.a2 broke it, back to unpatched
 - V1.3.12: Patched. Missing plugins folder so Dance emotes aren't appearing properly on mod managers unless manually tampered with
+- V1.3.13: Patched
 <img width="1365" height="705" alt="Emote_Wheel" src="https://github.com/user-attachments/assets/1e05afb0-b3ed-48bf-8e2f-8a7181eebf98" />
 
 ### [MoreBankTabsFixed](https://thunderstore.io/c/atlyss/p/SnivyXXY/MoreBankTabsFixed/)
