@@ -63,6 +63,7 @@ The texture swapper wasn't designed for mod managers...
 ### [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/)
 [Discord server](https://discord.gg/pa6tETMgw8) is available
 - Overwrites ButteredLillysBeyondLimits due to sharing GUID
+- Due to being a fork built off of BL, it shares the same exact bugs as stated previously, the Patcher currently doesn't handle this mod
 
 ## Deprecated
 Deprecateds are a funny story. I'll add them as I see needed based on reports.
