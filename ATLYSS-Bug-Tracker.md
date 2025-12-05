@@ -24,7 +24,7 @@ Noted by the author
 
 ### [Clearwater_ToolbarTweaks](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_ToolbarTweaks/)
 [Github page](https://github.com/ClearwaterUK/atlyss-uitweaks) is available
-- Throws out a error every time you load up a character (ignore it)
+- Throws out a harmless error every time you load up a character with "Show XP to level up on toolbar" active, disable it for versions past July 2025
 - Auto-collector has the tendency to duplicate items, alongside allowing itself to pick up 25/24 items in your inventory
 
 ### [No Safe Zone Cooldowns](https://thunderstore.io/c/atlyss/p/Vultumast/No_Safe_Zone_Cooldowns/)
