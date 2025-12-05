@@ -9,10 +9,6 @@ Very WIP mod so do expect bugs
 [Github page](https://github.com/sallys-workshop/Localyssation) is available
 - Throws out errors. Unproperly diagnosed currently
 
-### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
-[Discord thread](https://discord.com/channels/1395549829962137690/1429622216827338853) is available
-- Currently broken due to updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#chatx)
-
 ### [UIShortcuts](https://thunderstore.io/c/atlyss/p/crpz1/UIShortcuts/)
 [Github page](https://github.com/crpz1/AtlyssUIShortcuts) is available
 - Pressing space bar on a world portal point that's greyed out lets you use it anyway (likely unintended but we take it as feature, just noted here)
