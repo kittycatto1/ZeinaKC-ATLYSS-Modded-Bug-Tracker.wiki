@@ -1,6 +1,10 @@
 Note: Most of the page is done, but I'm not fully satisfied yet.
 
 ## SFW
+### [AtlyssItemStackMod](https://thunderstore.io/c/atlyss/p/Severnarch/AtlyssItemStackMod/)
+[Github page](https://github.com/Severnarch/AtlyssItemStackMod) is available
+- As one would expect, not having the mod enabled while one of your items is over the stack limit will cap it to the original amount and erase the rest, either don't use the mod (we have 8 bank tabs and a mod for 100), use backups with caution, or make sure you never get rid of the mod before cleansing
+
 ### [ValhATLYSS](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
 Very WIP mod so do expect bugs
 - Currently affected by game updates. [Issue](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)
