@@ -1,5 +1,6 @@
 "Because it's faster to put everything 1 place" -Me in my head\
-Simple Homebrewery tracker for keeping track of bugs & issues alongside quirks. Some of these will be eventually moved to the user manual instead or get patched.\
+Simple Homebrewery tracker for keeping track of bugs & issues alongside quirks. Some of these will be eventually moved to the user manual instead or get patched.
+
 Also acts as a diagnosis for Homebrewery packs, keeping track of what mods have issues and listing the solution, before being forwarded to the authors.\
 [JSONLint](https://jsonlint.com/) is the primary method used for troubleshooting Homebrewery packs, suggested for creators to use as well!
 
@@ -11,10 +12,11 @@ Contacts
 - [Github Issues page](https://github.com/Catman-232/Homebrewery/issues)
 - [Trello page](https://trello.com/b/ScxR7Blt/homebrewery)
 
-Tracker (tracking from V4.6.35)
-- Minor (V4.6.35): Calling more than 1 NPC at once using [ChatMacros](https://thunderstore.io/c/atlyss/p/Marioalexsan/ChatMacros/) will cause calling the HB Phone to jump to the first NPC called's position, alongside locking the player's camera to the position of that NPC
-- Minor (V4.6.35): Calling the Homebrewery Phone by command (`/hb call` or `/hb call hb`) will cause the player to rotate to the 0 0 0 XYZ, but using the Ctrl + P hotkey to call the phone instead (which doesn't do this), creates a new checkpoint for the command
-- Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was (112025.a1)
+Tracker (tracking from V4.6.40)
+- Major (V4.6.40): Currently suffering a major incompatibility with [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/) that's being looked into, has to be patched on Localyssation's side unfortunately
+- Mid (V4.6.40): The extended UI for Dyes isn't able to be properly interacted with by Controllers, currently not fully known the extent of the controller incompatibility
+- Minor (V4.6.35): Calling more than 1 NPC at once using [ChatMacros](https://thunderstore.io/c/atlyss/p/Marioalexsan/ChatMacros/) will cause both the player and an NPC to lock onto each other's directions until they leave the zone or reopen. Interacting with something that has a intro trigger jumps the camera position back to the NPC they're locked onto
+- Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was
 
 ## Homebrewery packs
 ### [OrcaFinCape](https://thunderstore.io/c/atlyss/p/themossgarden/OrcaFinCape/)
