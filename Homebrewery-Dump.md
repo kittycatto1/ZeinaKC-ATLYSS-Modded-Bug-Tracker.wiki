@@ -23,7 +23,7 @@ Tracker (tracking from V4.6.40)
 [OrcaFinCape](https://thunderstore.io/c/atlyss/p/themossgarden/OrcaFinCape/)\
 [Overalls](https://thunderstore.io/c/atlyss/p/Cozzy/Overalls/)\
 [ShadowImp Siloh1 Edit NSFW](https://thunderstore.io/c/atlyss/p/Siloh1/ShadowImp_Siloh1_Edit_NSFW/)
-- Missing a plugins override folder. The Homebrewery Files folder must be put in a plugins folder like this: `plugins\HomebreweryFiles`
+- Missing a plugins override folder. The HomebreweryFiles folder must be put in a plugins folder like this: `plugins\HomebreweryFiles`
 
 [Late Rocker Pack](https://thunderstore.io/c/atlyss/p/late/Late_Rocker_Pack/)
 - Just missing Song SFXs for the assignments, won't bother to list them
