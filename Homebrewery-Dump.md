@@ -6,11 +6,11 @@ Also acts as a diagnosis for Homebrewery packs, keeping track of what mods have 
 
 # [Homebrewery](https://thunderstore.io/c/atlyss/p/Catman232/Homebrewery/)
 Contacts
-- [Discord thread](https://discord.com/channels/1395549829962137690/1398423309342736414)
-- [Github User Manual](https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual)
-- [Github Scriptables dump](https://github.com/Catman-232/Homebrewery/tree/main/Scriptable)
-- [Github Issues page](https://github.com/Catman-232/Homebrewery/issues)
-- [Trello page](https://trello.com/b/ScxR7Blt/homebrewery)
+- [**Discord thread**](https://discord.com/channels/1395549829962137690/1398423309342736414)
+- [**Github User Manual**](https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual)
+- [**Github Scriptables dump**](https://github.com/Catman-232/Homebrewery/tree/main/Scriptable)
+- [**Github Issues page**](https://github.com/Catman-232/Homebrewery/issues)
+- [**Trello page**](https://trello.com/b/ScxR7Blt/homebrewery)
 
 Tracker (tracking from V4.6.40)
 - Major (V4.6.40): Currently suffering a major incompatibility with [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/) that's being looked into, has to be patched on Localyssation's side unfortunately
