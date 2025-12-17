@@ -9,8 +9,9 @@ In this guide we will learn how to create, upload, manage, and maintain modpacks
 - [**How to Create**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Modpack-Creation-&-Optimisation#what-is-a-modpack--how-to-make-one)
 - [**Kitchen Sink modpacks**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Modpack-Creation-&-Optimisation#kitchen-sink-modpacks)
 - [**Community modpacks**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Modpack-Creation-&-Optimisation#kitchen-sink-modpacks)
+#
 ## What is a modpack & how to make one?
-In general terms, modpacks are a collection of modifications (mods) optionally containing configuration files and sometimes entire mods, all bundled up in 1 place for ease of access to install via mod managers, I suggest and will be using [r2modman](https://thunderstore.io/c/atlyss/p/ebkr/r2modman/) (R2MM).
+In general terms, modpacks are a collection of modifications (mods) optionally containing configuration files and sometimes entire mods, all bundled up in 1 place for ease of access to install via mod managers, I suggest and will be using [**r2modman**](https://thunderstore.io/c/atlyss/p/ebkr/r2modman/) (R2MM).
 
 (This mega-section is based off of Thunderstore's [Creating a Package](https://wiki.thunderstore.io/mods/creating-a-package) and some templates from Mario's [AtlyssTemplateMod](https://github.com/Marioalexsan/AtlyssTemplateMod))\
 Let's start with figuring out how to create a package. You will need these three files which are case-sensitive, I've made a [Example Package.zip](https://github.com/user-attachments/files/24176913/ATLYSS_Modpack_Example.zip) you can use.
@@ -111,7 +112,8 @@ As stated previously, the format is flexible as long as you keep it functional:
 {"name":"ATLYSS_Modpack_Example","description":"This is an example modpacks description!","version_number":"0.0.1","website_url":"https://discord.gg/hQceRJ7pEW","dependencies":["BepInEx-BepInExPack-5.4.2304","AtlyssModding-ServerPrioritizer-0.0.6","Nessie-EasySettings-1.2.1"]}
 ```
 Like regular compression, nobody said it is pretty.
-#### Zipping the Package
+#
+#### Zipping Your Package
 We'll be using [**7-Zip**](https://www.7-zip.org/) as it's compatible across different operating systems.\
 Once you have your files ready like `manifest.json`, `icon.png` and `README.md`, select all of the files (not the folder containing them) and right click to open the context menu, then either:
 - 7-Zip -> Add to archive... -> OK (If you selected multiple files, it will name the zip after the folder they're inside of)
@@ -121,7 +123,7 @@ Once you have your files ready like `manifest.json`, `icon.png` and `README.md`,
 
 Now we've officially made a package compatible with Thunderstore's upload requirements, if you've been following the creation guide up to this point, you should have been Thunderstore's [**Manifest Validator**](https://thunderstore.io/tools/manifest-v1-validator/) & [**Markdown Preview**](https://thunderstore.io/tools/markdown-preview/) to make sure your package works, but we need to do one more test to be sure.
 
-#### Testing the Package
+#### Testing Your Package
 Open r2modman (or any mod manager you have supported by Thunderstore), select a profile then go into settings, and search for "Import local mod".\
 <img width="1366" height="410" alt="Import local mod" src="https://github.com/user-attachments/assets/8f7aba42-f1e8-44e5-b99d-af643dd89745" />
 Once you find the option, click on it and "select file" when prompted, then find the ZIP package we created earlier and select it. If you correctly did everything up to this point, you'll see all of the metadata we filled out earlier here, click "Import local mod" and let's see it in our installed tab.\
@@ -130,6 +132,35 @@ Once you find the option, click on it and "select file" when prompted, then find
 And congrats! Our package is now officially compatible for upload and for the mod managers. Right now our modpack does nothing as mod managers do not offer modpack support for imports, but it should work when installed through the online tab when we upload it.
 
 If you're paying attention, you may have noticed R2MM named the team "ATLYSS", this is due to the ```{team name}-{package name}-{version number}``` structure that Thunderstore uses. When we upload our modpack, Thunderstore will automatically name the package for us using that structure and assign us a team prefix anyways, though if you really want, you can name the zip something like ```CoolAuthor-ATLYSS_Example_Modpack``` and R2MM will assign CoolAuthor as the team. I guess it is worth noting that you don't need to stress about the name of the ZIP if you decide to rename it, as Thunderstore will take care of it.
+#
+### Packaging Your Modpacks
+(This section is based off of Thunderstore's [Packaging Your Mods](https://wiki.thunderstore.io/mods/packaging-your-mods))
+
+While we know how the structure of our packages looks like, if we wanted to include more files then we will need to understand how mod managers handle the structure.\
+This structure will apply to uploading packages on Thunderstore that use BepInEx as the modloader in general, it is worth keeping in mind when you decide to do more. Below is the list of all the valid folders we can use, I highlighted the ones we'll be and our community uses, crossing out the rest:
+- `BepInEx\config`
+- `BepInEx\plugins`
+- ~~BepInEx\core~~
+- ~~BepInEx\patchers~~
+- ~~BepInEx\monomod~~
+
+You don't need to add the BepInEx main folder as the `configs` & `plugins` folders work by themselves but no harm in either methods in my opinion.\
+First we need to make sure our package is valid for upload before we can make sure its compatible with mod manager structures, we can easily check this by opening our ZIP file and seeing what shows up first
+- A folder shows up *CONTAINING* our files -> Invalid structure (zipped the folder containing the files)
+- The files we included in the package -> Valid structure (zipped the contents of the folder)
+
+Now let's see how our mod manager extracts our files when we install the package. I must warn that I can't guarantee consistency if you or another player are using a different manager than [**r2modman**](https://thunderstore.io/c/atlyss/p/ebkr/r2modman/) like [Thunderstore Mod Manager](https://www.overwolf.com/app/thunderstore-thunderstore_mod_manager) or [Gale Mod Manager](https://thunderstore.io/c/atlyss/p/Kesomannen/GaleModManager/), as they're different apps that may use different extraction methods.
+
+For every package we install with our mod manager, a folder is created inside of `BepInEx\plugins\` using the `{team name}-{package name}` structure. The mod manager will extract from our ZIP package and empty out all the files before dumping everything into that folder, potentially destroying entire folders in the process due to invalid structures or file replacement conflicts.\
+That is where we'll need to use the `plugins` override folder, if you have any additional files that need to be  preserved in their original structure then all you have to do is put them inside of a folder named "plugins", the mod manager will destroy the plugins folder before dumping the contents but will preserve any subfolders, unlike without.\
+Just to be clear, the mod manager will put *everything* into this `BepInEx\plugins\` folder unless instructed otherwise, we are simply telling it to preserve our folders in this specific way.
+
+The other thing we can add to our modpack is configuration files, while I personally don't suggest this and advise against it, I've already included ServerPrioritizer as an example for it, just be wary that by including these files you risk overwriting people's configurations.\
+For this the `config` redirect folder is required, no there isn't a plugins boogeyman like earlier. Simply make a folder named "config" and add a valid CFG file used by one of the mods you included as part of your modpack, I've included this in the example modpack:
+```BepInEx\config\com.fleetime.serverprioritizer.cfg```
+I left it on default configurations but what you're expected to do here is insert the name of your ATLYSS lobby, do note it has to be exactly the same: `Eu 24/7 SFW` ≠ `eu 24/7 sfw`
+
+I think that's all... Is it? Oh, yeah, that's all, we can move on now.
 #
 ### Kitchen Sink modpacks
 - [Zeinas Essentials](https://thunderstore.io/c/atlyss/p/ZeinaKC/Zeinas_Essentials/)
