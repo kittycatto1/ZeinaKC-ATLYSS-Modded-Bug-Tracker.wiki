@@ -1,5 +1,5 @@
 # WIP
-In this guide we will learn how to create, upload, manage, and maintain modpacks on Thunderstore, then apply that knowledge to ATLYSS so you could make your own. For this guide I'll be focusing on server modpacks, but anyone is free to make their own and do whatever with it, just take responsibility for your actions like we all do.
+In this guide we will learn how to create, upload, manage, and maintain modpacks on Thunderstore, then apply that knowledge to ATLYSS so you could make your own. For this guide I'll be focusing on server modpacks, but most if not all information here can be used for learning how to upload and use Thunderstore in general.
 # Resources
 - [**Thunderstore Wiki**](https://wiki.thunderstore.io/)
 - [**Thunderstore Discord**](https://discord.gg/tAFBAsvURm)
@@ -86,13 +86,13 @@ Here is our small example of dependencies, it includes [BepInExPack](https://thu
         "Nessie-EasySettings-1.2.1"
     ]
 ```
-JSON's format is pretty flexible so you don't need to follow it to a T, I just used JSONLint to format it for this example, for example, this is fine:
+JSON's format is pretty flexible so you don't need to follow it to a tee, I just used JSONLint to format it for this example, for example, this is fine:
 ```json
 "dependencies":["BepInEx-BepInExPack-5.4.2304","AtlyssModding-ServerPrioritizer-0.0.6","Nessie-EasySettings-1.2.1"]
 ```
 When adding packages to the list, you'll need to contain them inside of 2 quotations (`""`) and then add a comma (`,`) for each string except the last one, called End of File (EoF), this is JSON in general but you likely won't need to do more than this.
 
-#### Example Manifest
+### Example Manifest
 Now that we went through all of the acceptable Manifest properties, we can now combine them to make a valid package.
 ```json
 {
@@ -111,9 +111,9 @@ As stated previously, the format is flexible as long as you keep it functional:
 ```json
 {"name":"ATLYSS_Modpack_Example","description":"This is an example modpacks description!","version_number":"0.0.1","website_url":"https://discord.gg/hQceRJ7pEW","dependencies":["BepInEx-BepInExPack-5.4.2304","AtlyssModding-ServerPrioritizer-0.0.6","Nessie-EasySettings-1.2.1"]}
 ```
-Like regular compression, nobody said it is pretty.
+Like regular compression, nobody said it was pretty.
 #
-#### Zipping Your Package
+### Zipping Your Package
 We'll be using [**7-Zip**](https://www.7-zip.org/) as it's compatible across different operating systems.\
 Once you have your files ready like `manifest.json`, `icon.png` and `README.md`, select all of the files (not the folder containing them) and right click to open the context menu, then either:
 - 7-Zip -> Add to archive... -> OK (If you selected multiple files, it will name the zip after the folder they're inside of)
@@ -121,19 +121,9 @@ Once you have your files ready like `manifest.json`, `icon.png` and `README.md`,
 <img width="681" height="416" alt="7-Zip" src="https://github.com/user-attachments/assets/0a181128-cd34-4a3b-8cf0-f724792ed52d" />
 <img width="598" height="414" alt="Send to" src="https://github.com/user-attachments/assets/888cb85f-a46c-442f-b950-4853244e0194" />
 
-Now we've officially made a package compatible with Thunderstore's upload requirements, if you've been following the creation guide up to this point, you should have been Thunderstore's [**Manifest Validator**](https://thunderstore.io/tools/manifest-v1-validator/) & [**Markdown Preview**](https://thunderstore.io/tools/markdown-preview/) to make sure your package works, but we need to do one more test to be sure.
-
-#### Testing Your Package
-Open r2modman (or any mod manager you have supported by Thunderstore), select a profile then go into settings, and search for "Import local mod".\
-<img width="1366" height="410" alt="Import local mod" src="https://github.com/user-attachments/assets/8f7aba42-f1e8-44e5-b99d-af643dd89745" />
-Once you find the option, click on it and "select file" when prompted, then find the ZIP package we created earlier and select it. If you correctly did everything up to this point, you'll see all of the metadata we filled out earlier here, click "Import local mod" and let's see it in our installed tab.\
-<img width="640" height="590" alt="Import mod" src="https://github.com/user-attachments/assets/043caa51-c233-4bf8-bae1-85f02512936c" />
-<img width="1128" height="246" alt="Mod imported" src="https://github.com/user-attachments/assets/3b355534-0967-466e-a75e-e6fa1d42b1e6" />\
-And congrats! Our package is now officially compatible for upload and for the mod managers. Right now our modpack does nothing as mod managers do not offer modpack support for imports, but it should work when installed through the online tab when we upload it.
-
-If you're paying attention, you may have noticed R2MM named the team "ATLYSS", this is due to the ```{team name}-{package name}-{version number}``` structure that Thunderstore uses. When we upload our modpack, Thunderstore will automatically name the package for us using that structure and assign us a team prefix anyways, though if you really want, you can name the zip something like ```CoolAuthor-ATLYSS_Example_Modpack``` and R2MM will assign CoolAuthor as the team. I guess it is worth noting that you don't need to stress about the name of the ZIP if you decide to rename it, as Thunderstore will take care of it.
+Now we've officially made a package compatible with Thunderstore's upload requirements, if you've been following the creation guide up to this point, you should have been using Thunderstore's [**Manifest Validator**](https://thunderstore.io/tools/manifest-v1-validator/) & [**Markdown Preview**](https://thunderstore.io/tools/markdown-preview/) to make sure your package works, we will do one more test at the end, though.
 #
-### Packaging Your Modpacks
+## Packaging Your Modpacks
 (This section is based off of Thunderstore's [Packaging Your Mods](https://wiki.thunderstore.io/mods/packaging-your-mods))
 
 While we know how the structure of our packages looks like, if we wanted to include more files then we will need to understand how mod managers handle the structure.\
