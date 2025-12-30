@@ -7,7 +7,7 @@ Quick list of mods broken by the November update (112025.a1 and higher), with a 
 ## Broken
 ### [OrbColors](https://thunderstore.io/c/atlyss/p/Yavamar/OrbColors/)
 - V1.2.3: Soft-locks the game whenever you try to shield, unable to unshield or attack until your stamina runs out, only to not be able to interact with the rest of the game anyways afterwards
-- Patched? Nope, author is MIA until later notice
+- V1.2.4: Patched
 
 ### [AtlyssPluginSettings](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/)
 - V1.0.1: Semi-repeat of EasySettings, resets Settings.json before going dormant
