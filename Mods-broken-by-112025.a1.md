@@ -5,10 +5,6 @@ Quick list of mods broken by the November update (112025.a1 and higher), with a 
 - 112025.a4: Nothing
 
 ## Broken
-### [OrbColors](https://thunderstore.io/c/atlyss/p/Yavamar/OrbColors/)
-- V1.2.3: Soft-locks the game whenever you try to shield, unable to unshield or attack until your stamina runs out, only to not be able to interact with the rest of the game anyways afterwards
-- V1.2.4: Patched
-
 ### [AtlyssPluginSettings](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/)
 - V1.0.1: Semi-repeat of EasySettings, resets Settings.json before going dormant
 - Patched? Nope, author is MIA until later notice
@@ -18,6 +14,10 @@ Quick list of mods broken by the November update (112025.a1 and higher), with a 
 - Patched? Nope, author is MIA until later notice
 
 ## Patched
+### [OrbColors](https://thunderstore.io/c/atlyss/p/Yavamar/OrbColors/)
+- V1.2.3: Soft-locks the game whenever you try to shield, unable to unshield or attack until your stamina runs out, only to not be able to interact with the rest of the game anyways afterwards
+- V1.2.4: Patched
+
 [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)\
 Reported by Xesy
 - V1.9.2: Bricks your ability to open the chat and crashes the game if you do send a message. Its features technically work
