@@ -29,8 +29,11 @@ Very WIP mod so do expect bugs. Currently affected by game updates. [Issue](http
 
 [Prop_Placer](https://thunderstore.io/c/atlyss/p/FireNoobsta/Prop_Placer/) & [MapLoader](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/)\
 Notes by the author
-- Prop_Loader: "Unmodded clients connecting to a host with this mod will likely see errors for unspawned network objects in their console, but are otherwise unaffected. Also, by default non hosts can only place 5 props max per player, but this can be changed in the config. Players that leave will also despawn their respective props, unless you change the config to keep them."
+- Prop_Loader: "Unmodded clients connecting to a host with this mod will likely see errors for unspawned network objects in their console, but are otherwise unaffected."
 - MapLoader: "Clients will see a unity error for every portal they don't have when spawning into Sanctum. As far as I'm aware, this can be safely ignored."
+
+[AutoSaver](https://thunderstore.io/c/atlyss/p/Marioalexsan/AutoSaver/) | ([Github page](https://github.com/Marioalexsan/AutoSaver/))\
+Currently throws out 3 warning logs at startup, then a fourth one if you don't have MoreBankTabsFixed and boot up a character. All of these should be ignored.
 
 [Clearwater_ToolbarTweaks](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_ToolbarTweaks/) | ([Github page](https://github.com/ClearwaterUK/atlyss-uitweaks))\
 Having `Show XP to level up on toolbar` enabled will throw out a harmless error every time you load a character, disable it for versions past July 2025.\
@@ -50,6 +53,9 @@ Fucks up the hue sprites for Skin & Hair and uncaps the zoom-in but not zoom-out
 [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/) | ([Discord server](https://discord.gg/pa6tETMgw8))\
 Overwrites ButteredLillysBeyondLimits due to sharing GUID and shares the same exact bugs as stated previously, the patcher doesn't and won't handle these forks.
 
+[NPCAppearanceMod](https://thunderstore.io/c/atlyss/p/rydoq/NPCAppearanceMod/) | ([Github page](https://github.com/rydoq/angelaboobs))\
+Throws out a harmless error when you boot up the game about a shader compiler not found in the blob. Ignore it
+
 ## Deprecated
 Deprecateds are a funny story. I'll add them as I see needed based on reports.
 
@@ -59,7 +65,7 @@ Breaks your ability to send messages and a faulty file structure for automatic s
 [Clearwater AdditionalFastTravel](https://thunderstore.io/c/atlyss/p/Clearwater/Clearwater_AdditionalFastTravel/) | ([Github page](https://github.com/ClearwaterUK/atlyss-additionalfasttravel))\
 `/Warp` soft-locks and `/Goto` doesn't work anymore. (Broken for versions past October 2025)
 
-[BepInEx Fixer](https://thunderstore.io/c/atlyss/p/StuntedRaccoon/BepInEx_Fixer/) | ([Github page](https://github.com/Skizerzz/BepInExFixer))
+[BepInEx Fixer](https://thunderstore.io/c/atlyss/p/StuntedRaccoon/BepInEx_Fixer/) | ([Github page](https://github.com/Skizerzz/BepInExFixer))\
 Throws out a giant harmless error log, ignore it. (Redundant for versions past July 2025)
 
 [ClassCombos](https://thunderstore.io/c/atlyss/p/Yavamar/ClassCombos/)\
