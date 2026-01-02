@@ -32,9 +32,6 @@ Notes by the author
 - Prop_Loader: "Unmodded clients connecting to a host with this mod will likely see errors for unspawned network objects in their console, but are otherwise unaffected."
 - MapLoader: "Clients will see a unity error for every portal they don't have when spawning into Sanctum. As far as I'm aware, this can be safely ignored."
 
-[AtlyssAutoFishingAndChilling](https://thunderstore.io/c/atlyss/p/BLKNeko/AtlyssAutoFishingAndChilling/) | ([Github page](https://github.com/BLKNeko/AtlyssFishingAndChilling))\
-Throws out a seemly harmless error log when booting up the game. Ignore it.
-
 [AutoSaver](https://thunderstore.io/c/atlyss/p/Marioalexsan/AutoSaver/) | ([Github page](https://github.com/Marioalexsan/AutoSaver/))\
 Currently throws out 3 warning logs at startup, then a fourth one if you don't have MoreBankTabsFixed and boot up a character. All of these should be ignored.
 
