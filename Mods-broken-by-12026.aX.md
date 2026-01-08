@@ -8,14 +8,14 @@ I'll try to report to [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-
 ### [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/)
 Reported by Mama Willow
 - V7.3.1: Breaks chat
-- Unpatched
-
-### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
-- V2.0.3: Broke
-- Unpatched
+- Unpatched, work in progress from author
 
 ## Patched
-### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
+[AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
+- V2.0.3: Broke
+- V2.0.4: Patched
+
+[ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
 Reported by Newt
 - V2.0.0: Broke
 - V2.0.1: patched
