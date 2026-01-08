@@ -1,4 +1,5 @@
-Quick list of mods broken by the November update (112025.a1 and higher), with a "patched?" check.
+# NO LONGER MAINTAINED
+Quick list of mods broken by the November 2025 update (112025.a1 and higher), with a "patched?" check.
 - 112025.a1: Most of this list
 - 112025.a2: Only broke Emote Wheel (again)
 - 112025.a3: Homebrewery and OrbColors got bugged, HB is patched but will track at [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump#homebrewery)
