@@ -19,14 +19,22 @@ Tracker (tracking from V4.7.2)
 - Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was
 
 ## Homebrewery packs
+[WolfKann Skins](https://thunderstore.io/c/atlyss/p/WolfKann/WolfKann_Skins/)\
+```Bomb Throw-WolfKann-WolfKann_Skins-Weapon-WFKA_Bomb_Thrower _enchantCostItem found multiple matches: Stone. Consider making it more specific. Using the first match.```\
+Did you mean "Rock"? There's 5 matches for Stone, "Stone Greatblade", "Illusion Stone", "Might Stone", "Agility Stone", and "Flux Stone"
+
+[Mystic Poon Lore Pack](https://thunderstore.io/c/atlyss/p/PoonCult/Mystic_Poon_Lore_Pack/)\
+```Order_Rank_Badge_ - Invalid escape character in string.```\
+Looks like this is a template file, it breaks because the description has newlines to be readable. Ideally don't include this in the final package.
+
 [Funtime Foxy Skin for Poons](https://thunderstore.io/c/atlyss/p/Dr_Mango/Funtime_Foxy_Skin_for_Poons/)\
 [OrcaFinCape](https://thunderstore.io/c/atlyss/p/themossgarden/OrcaFinCape/)\
 [Overalls](https://thunderstore.io/c/atlyss/p/Cozzy/Overalls/)\
 [ShadowImp Siloh1 Edit NSFW](https://thunderstore.io/c/atlyss/p/Siloh1/ShadowImp_Siloh1_Edit_NSFW/)
 - Missing a plugins override folder. The HomebreweryFiles folder must be put in a plugins folder like this: `plugins\HomebreweryFiles`
 
-[Late Rocker Pack](https://thunderstore.io/c/atlyss/p/late/Late_Rocker_Pack/)
-- Just missing Song SFXs for the assignments, won't bother to list them
+[Late Rocker Pack](https://thunderstore.io/c/atlyss/p/late/Late_Rocker_Pack/)\
+Just missing Song SFXs for the assignments, won't bother to list them
 
 [Scugs and Lizors](https://thunderstore.io/c/atlyss/p/BlossomLizard/Scugs_and_Lizors/)
 ```
@@ -36,6 +44,17 @@ Tracker (tracking from V4.7.2)
 [Warning:Homebrewery] Novice Rifle-BlossomLizard-Scugs_and_Lizors-Weapon-RW-Rifle_Novice _hitSound name invalid: BlossomLizard-Scugs_and_Lizors-SFX-RW-Rifle_Base-HitSound
 ```
 - The HitSound SFX is a text file, idk why the author didn't just not fill the `_hitSound` field if they knew its not working and instead just made up 4 error logs
+
+[AbyssalRam Abyssal Imp Skin](https://thunderstore.io/c/atlyss/p/AbyssalRam/AbyssalRam_Abyssal_Imp_Skin/)\
+```
+[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
+[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
+[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
+[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
+[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
+[Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
+```
+Likely something to do with the exports of the Meshes. Re-export with some options off?
 
 [AbyssalRam Abyssal Imp Skin](https://thunderstore.io/c/atlyss/p/AbyssalRam/AbyssalRam_Abyssal_Imp_Skin/)\
 [Archons Bits And Pieces](https://thunderstore.io/c/atlyss/p/Archons/Archons_Bits_And_Pieces/)\
@@ -66,5 +85,5 @@ Tracker (tracking from V4.7.2)
 [Stoneslabs Outfits](https://thunderstore.io/c/atlyss/p/Stoneslab/Stoneslabs_Outfits/)
 - Issue: Invalid meshes, nothing to do but wait for HB to re-add the meshes
 
-[Male Yordle Pack](https://thunderstore.io/c/atlyss/p/JayHog1992/Male_Yordle_Pack/)
-- Lacks boob texturing, author went inactive after so you're not getting this fixed
+[Male Yordle Pack](https://thunderstore.io/c/atlyss/p/JayHog1992/Male_Yordle_Pack/)\
+Lacks boob texturing, author went inactive after so you're not getting this fixed
