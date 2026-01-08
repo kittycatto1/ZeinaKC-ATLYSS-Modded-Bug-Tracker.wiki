@@ -3,6 +3,9 @@ Quick list of mods broken by the 2025 January update (112025.a1 and higher), wit
 - 12026.a2: Nothing I guess
 
 ## Broken
+### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
+- V2.0.3: Broke
+- Unpatched
 
 ## Patched
 ### [ChatX](https://thunderstore.io/c/atlyss/p/BobFromIT/ChatX/)
