@@ -13,13 +13,13 @@
 Causes issues with XP and leveling up in multiplayer. Refer to [Issue #4](https://github.com/Yavamar/CustomQuests/issues/4).
 
 [AtlyssItemStackMod](https://thunderstore.io/c/atlyss/p/Severnarch/AtlyssItemStackMod/) | ([Github page](https://github.com/Severnarch/AtlyssItemStackMod))\
-Suffers vanilla-modded incompatibility. Refer to [Issue #3](https://github.com/Severnarch/AtlyssItemStackMod/issues/3).
+Suffers vanilla-modded incompatibility. Refer to the [Issues page](https://github.com/Severnarch/AtlyssItemStackMod/issues).
 
 [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/) | ([Github page](https://github.com/sallys-workshop/Localyssation))\
-Throws out errors. Needs more diagnosis.
+Currently broken due to game updates and suffers a major compatibility with Homebrewery.
 
 [AtlyssPluginSettings](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssPluginSettings/) | ([Github page](https://github.com/portalsam1/AtlyssPluginSettings))\
-Incompatible with EasySettings, appearing on top of it in the settings. And currently broken due to updates. [Issue](https://github.com/portalsam1/AtlyssPluginSettings).
+Incompatible with EasySettings, appearing on top of it in the settings. And currently broken due to updates.
 
 [No Safe Zone Cooldowns](https://thunderstore.io/c/atlyss/p/Vultumast/No_Safe_Zone_Cooldowns/)\
 Casting a skill twice in multiplayer causes infinite casting. Needs more diagnosis.
@@ -43,18 +43,19 @@ The auto-collector has the tendency to duplicate items, alongside allowing itsel
 Pressing space bar on a world portal point that's greyed out lets you use it anyway (likely unintended but we take it as feature, just noted here).
 
 [Penggrin QOL](https://thunderstore.io/c/atlyss/p/penggrin12/Penggrin_QOL/) | ([Github contact](https://github.com/penggrin12))\
-Affects all interaction radiuses instead of item pickup radiuses (NPCs, Switches, Fishing and Mining nodes, the latter two throwing a reach error if too far away)
+Affects all interaction radiuses instead of item pickup radiuses (NPCs, Switches, Fishing and Mining nodes, the latter two throwing a reach error if too far away).
 
 [AtlyssCharacterFreedom](https://thunderstore.io/c/atlyss/p/portalsam/AtlyssCharacterFreedom/) | ([Github page](https://github.com/portalsam1/AtlyssCharacterFreedom))\
-Fucks up the hue sprites for Skin & Hair and uncaps the zoom-in but not zoom-out\
+Fucks up the hue sprites for Skin & Hair and uncaps the zoom-in but not zoom-out.\
 <img width="207" height="527" alt="Image" src="https://github.com/user-attachments/assets/f2925c95-3bdb-4af4-8444-481b2529c978" />
 
 ## NSFW
 [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/) | ([Discord server](https://discord.gg/pa6tETMgw8))\
+Currently broken due to game updates, breaking the chat functionality. [Issue](https://github.com/Severnarch/AtlyssItemStackMod/issues)\
 Overwrites ButteredLillysBeyondLimits due to sharing GUID and shares the same exact bugs as stated previously, the patcher doesn't and won't handle these forks.
 
 [NPCAppearanceMod](https://thunderstore.io/c/atlyss/p/rydoq/NPCAppearanceMod/) | ([Github page](https://github.com/rydoq/angelaboobs))\
-Throws out a harmless error when you boot up the game about a shader compiler not found in the blob. Ignore it
+Throws out a harmless error when you boot up the game about a shader compiler not found in the blob. Ignore it.
 
 ## Deprecated
 Deprecateds are a funny story. I'll add them as I see needed based on reports.
