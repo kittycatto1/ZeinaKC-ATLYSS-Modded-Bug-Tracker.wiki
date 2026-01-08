@@ -12,10 +12,10 @@ Contacts
 - [**Github Issues page**](https://github.com/Catman-232/Homebrewery/issues)
 - [**Trello page**](https://trello.com/b/ScxR7Blt/homebrewery)
 
-Tracker (tracking from V4.6.40)
+Tracker (tracking from V4.6.70)
+- Major (V4.6.70): Weapon conditions are currently unusable and commented out by Homebrewery until later notice
 - Major (V4.6.40): Currently suffering a major incompatibility with [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/) that's being looked into, has to be patched on Localyssation's side unfortunately
 - Mid (V4.6.40): The extended UI for Dyes isn't able to be properly interacted with by Controllers, currently not fully known the extent of the controller incompatibility
-- Minor (V4.6.35): Calling more than 1 NPC at once using [ChatMacros](https://thunderstore.io/c/atlyss/p/Marioalexsan/ChatMacros/) will cause both the player and an NPC to lock onto each other's directions until they leave the zone or reopen. Interacting with something that has a intro trigger jumps the camera position back to the NPC they're locked onto
 - Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was
 
 ## Homebrewery packs
