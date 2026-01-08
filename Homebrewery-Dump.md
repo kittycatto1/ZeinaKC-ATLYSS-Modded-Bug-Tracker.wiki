@@ -12,10 +12,10 @@ Contacts
 - [**Github Issues page**](https://github.com/Catman-232/Homebrewery/issues)
 - [**Trello page**](https://trello.com/b/ScxR7Blt/homebrewery)
 
-Tracker (tracking from V4.6.70)
-- Major (V4.6.70): Weapon conditions are currently unusable and commented out by Homebrewery until later notice
+Tracker (tracking from V4.7.2)
+- Major (V4.6.70): Weapon conditions are currently unavailable in vanilla and Homebrewery has them commented out
 - Major (V4.6.40): Currently suffering a major incompatibility with [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/) that's being looked into, has to be patched on Localyssation's side unfortunately
-- Mid (V4.6.40): The extended UI for Dyes isn't able to be properly interacted with by Controllers, currently not fully known the extent of the controller incompatibility
+- Mid (V4.6.40): Unfortunately there isn't controller compatibility, messing up some aspects like the the extended UI for Dyes or the HB phone
 - Minor (V4.6.32): HB Phone isn't auto-selecting Sanctum, but A-D hotkeys still choose the correct waypoints as if it was
 
 ## Homebrewery packs
