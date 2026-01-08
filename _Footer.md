@@ -7,4 +7,5 @@ Tracker reports\
 [**Homebrewery Dump**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Homebrewery-Dump)
 
 Mods broken by game updates\
-[**Mods broken by 112025.a1-a4**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1)
+[**Mods broken by 12026.aX**](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-12026.aX)
+[Mods broken by 112025.aX](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.aX)
