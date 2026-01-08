@@ -3,6 +3,10 @@ Quick list of mods broken by the 2025 January update (112025.a1 and higher), wit
 - 12026.a2: Nothing I guess
 
 ## Broken
+### [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/)
+- V7.3.1: Breaks chat
+- Unpatched
+
 ### [AllowAnyNames](https://thunderstore.io/c/atlyss/p/Marioalexsan/AllowAnyNames/)
 - V2.0.3: Broke
 - Unpatched
@@ -12,4 +16,4 @@ Quick list of mods broken by the 2025 January update (112025.a1 and higher), wit
 - V2.0.0: Broke
 - V2.0.1: patched
 
-Oh... Well, I'll be back later I guess.
+It's WIP so I wouldn't consider it just yet, though [AtlyssCommandsLib](https://thunderstore.io/c/atlyss/p/Soggy_Pancake/AtlyssCommandLib/) may be messing with commands, disable it for safety if encountering issues with commands.
