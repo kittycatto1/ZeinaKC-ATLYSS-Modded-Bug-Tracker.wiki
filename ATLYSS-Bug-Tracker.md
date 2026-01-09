@@ -51,7 +51,6 @@ Fucks up the hue sprites for Skin & Hair and uncaps the zoom-in but not zoom-out
 
 ## NSFW
 [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/) | ([Discord server](https://discord.gg/pa6tETMgw8))\
-Currently broken due to game updates, breaking the chat functionality. [Issue](https://github.com/Severnarch/AtlyssItemStackMod/issues)\
 Overwrites ButteredLillysBeyondLimits due to sharing GUID and shares the same exact bugs as stated previously, the patcher doesn't and won't handle these forks.
 
 [NPCAppearanceMod](https://thunderstore.io/c/atlyss/p/rydoq/NPCAppearanceMod/) | ([Github page](https://github.com/rydoq/angelaboobs))\
