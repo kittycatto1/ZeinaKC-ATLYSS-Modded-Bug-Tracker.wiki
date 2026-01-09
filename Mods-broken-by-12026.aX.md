@@ -6,13 +6,15 @@ I'll try to report to [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-
 - 12026.a3: Patched Vore for in exchange for breaking Tanuki. Messed up with Homebrewery's CondManager which got patched in 4.7.3.
 
 ## Broken
+Oh... Well, back to what I was doing.
+
+## Patched
 ### [Tanuki ATLYSS](https://thunderstore.io/c/atlyss/p/Tanuki/Tanuki_Atlyss/)
 Reported by Newt.
 - V2.2.4: Breaks chat
-- Unpatched
+- V2.3.0: Patched
 
-## Patched
-### [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/)
+[VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/)
 Reported by Mama Willow.
 - V7.3.1: Breaks chat
 - Patched by vanilla, still waiting on author patches
