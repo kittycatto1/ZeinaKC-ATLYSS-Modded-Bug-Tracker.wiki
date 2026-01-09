@@ -5,6 +5,10 @@ I'll try to report to [Homebrewery Dump](https://github.com/kittycatto1/ZeinaKC-
 - 12026.a2: Nothing I guess
 
 ## Broken
+### [Tanuki ATLYSS](https://thunderstore.io/c/atlyss/p/Tanuki/Tanuki_Atlyss/)
+- V2.2.4: Breaks chat
+- Unpatched
+
 ### [VORE](https://thunderstore.io/c/atlyss/p/Koogle/VORE/)
 Reported by Mama Willow
 - V7.3.1: Breaks chat
