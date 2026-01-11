@@ -14,7 +14,9 @@ It is recommended you try to get help from Atlyss Modding Central where we have 
 ![r2mm](https://i.imgur.com/zogjzBU.png)\
 ![tsmm](https://i.imgur.com/JfScEH2.png)
 
-If you want the log file directly than on clipboard, you can click on `Browse profile folder` in your mod manager and open the `BepInEx` folder after you *installed BIE and opened the game once*.\
-If you're manually installing mods and you set up BIE correctly, it will generate the file in the same place, AKA the root folder. The path probably looks like this for you:\
-`C:\Program Files (x86)\Steam\steamapps\common\ATLYSS\BepInEx` -> `cache`, `config`, `core`, `patchers`, `plugins` folders, and then `LogOutput.txt`.\
-If the contents aren't the same, the folder is called `BepInExPack`, BIE isn't opening a console or generating a log, then your install is incorrect. Refer back to the [**BepInEx Thunderstore description**](https://thunderstore.io/c/atlyss/p/BepInEx/BepInExPack/) 
+To get the log file directly than on clipboard, go back to settings and click `Browse profile folder`, then open the `BepInEx` folder after you *installed BIE and launched the game once*.
+
+If you're manually installing mods and you set up BIE correctly, it will generate the file in the same place (the root folder). The path probably looks like this for you:\
+`C:\Program Files (x86)\Steam\steamapps\common\ATLYSS\BepInEx`: `cache`, `config`, `core`, `patchers`, `plugins` folders, and then `LogOutput.txt`.\
+If the contents aren't the same, the folder is called `BepInExPack`, BIE isn't opening a console or generating a log, then your install is incorrect. Refer back to the:\
+[**BepInExPack Thunderstore description**](https://thunderstore.io/c/atlyss/p/BepInEx/BepInExPack/)
