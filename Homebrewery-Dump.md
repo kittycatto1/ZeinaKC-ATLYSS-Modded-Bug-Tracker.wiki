@@ -12,7 +12,7 @@ Contacts
 - [**Github Issues page**](https://github.com/Catman-232/Homebrewery/issues)
 - [**Trello page**](https://trello.com/b/ScxR7Blt/homebrewery)
 
-Tracker (tracking from V4.7.2)
+Tracker (tracking from V4.7.3)
 - Major (V4.6.70): Weapon conditions are currently unavailable in vanilla and Homebrewery has them commented out
 - Major (V4.6.40): Currently suffering a major incompatibility with [Localyssation](https://thunderstore.io/c/atlyss/p/Sallys_Workshop/Localyssation/) that's being looked into, has to be patched on Localyssation's side unfortunately
 - Mid (V4.6.40): Unfortunately there isn't controller compatibility, messing up some aspects like the the extended UI for Dyes or the HB phone
@@ -45,7 +45,7 @@ Just missing Song SFXs for the assignments, won't bother to list them
 ```
 - The HitSound SFX is a text file, idk why the author didn't just not fill the `_hitSound` field if they knew its not working and instead just made up 4 error logs
 
-[AbyssalRam Abyssal Imp Skin](https://thunderstore.io/c/atlyss/p/AbyssalRam/AbyssalRam_Abyssal_Imp_Skin/)\
+[AbyssalRam Abyssal Imp Skin](https://thunderstore.io/c/atlyss/p/AbyssalRam/AbyssalRam_Abyssal_Imp_Skin/)
 ```
 [Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
 [Error  : Unity Log] Can't use AnimationClip::SetCurve at Runtime on non Legacy AnimationClips
@@ -58,13 +58,9 @@ Likely something to do with the exports of the Meshes. Re-export with some optio
 
 [AbyssalRam Abyssal Imp Skin](https://thunderstore.io/c/atlyss/p/AbyssalRam/AbyssalRam_Abyssal_Imp_Skin/)\
 [Archons Bits And Pieces](https://thunderstore.io/c/atlyss/p/Archons/Archons_Bits_And_Pieces/)\
-[Clandestine ContentPack](https://thunderstore.io/c/atlyss/p/TZH/Clandestine_ContentPack/)\
-[The Blossoms Armoury](https://thunderstore.io/c/atlyss/p/The_Blossoms/The_Blossoms_Armoury/)
+[Clandestine ContentPack](https://thunderstore.io/c/atlyss/p/TZH/Clandestine_ContentPack/)
 ```
 [Warning:Homebrewery] Archons_Bits_And_Pieces-Mesh-Moth - Glb file returned more than one mesh, we only want one!
-[Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Box - Glb file returned more than one mesh, we only want one!
-[Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Medium_Sword - Glb file returned more than one mesh, we only want one!
-[Warning:Homebrewery] The_Blossoms-The_Blossoms_Armoury-Mesh-Small_Aura - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] AbyssalRam-AbyssalRam_Abyssal_Imp_Skin-Mesh-BladeOfFlesh - Glb file returned more than one mesh, we only want one!
 [Warning:Homebrewery] TZH-Clandestine_ContentPack-Mesh-Descen_Ankh - Glb file returned more than one mesh, we only want one!
 ```
