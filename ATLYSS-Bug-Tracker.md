@@ -25,7 +25,7 @@ Incompatible with EasySettings, appearing on top of it in the settings. And curr
 Casting a skill twice in multiplayer causes infinite casting. Needs more diagnosis.
 
 [ValhATLYSS](https://thunderstore.io/c/atlyss/p/CCONX/ValhATLYSS/)\
-Very WIP mod so do expect bugs. Currently affected by game updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.a1#valhatlyss).
+Very WIP mod so do expect bugs. Currently affected by game updates. [Issue](https://github.com/kittycatto1/ZeinaKC-ATLYSS-Modded-Bug-Tracker/wiki/Mods-broken-by-112025.aX#valhatlyss).
 
 [Prop_Placer](https://thunderstore.io/c/atlyss/p/FireNoobsta/Prop_Placer/) & [MapLoader](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/)\
 Notes by the author
