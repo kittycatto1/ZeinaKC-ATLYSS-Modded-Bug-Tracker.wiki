@@ -12,7 +12,8 @@ It is recommended you try to get help from Atlyss Modding Central where we have 
 <sup>Do note your PC username may be included as a folder path, ask to share logs in DMs if you are worried.</sup>
 
 ![r2mm](https://i.imgur.com/zogjzBU.png)\
-![tsmm](https://i.imgur.com/JfScEH2.png)
+![tsmm](https://i.imgur.com/JfScEH2.png)\
+![gale](https://i.imgur.com/3tCSLlo.png)
 
 To get the log file directly than on clipboard, go back to settings and click `Browse profile folder`, then open the `BepInEx` folder after you *installed BIE and launched the game once*.
 
